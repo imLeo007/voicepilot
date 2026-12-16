@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+sqlalchemy[asyncio]
+aiosqlite
+python-multipart
+numpy
+agno>=3.3.1
+openai
+faster-whisper
+av<19
+kokoro-onnx
+chainlit==2.12.0
+opentelemetry-api==1.39.1
+opentelemetry-sdk==1.39.1
+gevent>=24.11.1
